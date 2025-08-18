@@ -11,7 +11,7 @@ $APP_NAME  = 'Ghi chú đơn giản';
 if (!file_exists($DATA_FILE)) {
     file_put_contents($DATA_FILE, json_encode(["notes" => []], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 }
-
+// test
 // Đọc dữ liệu
 function load_data(string $path): array {
     $raw = @file_get_contents($path);
